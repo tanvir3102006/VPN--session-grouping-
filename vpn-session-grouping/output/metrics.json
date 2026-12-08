@@ -1,0 +1,66 @@
+{
+  "metrics": {
+    "proposed": {
+      "n_groups": 15,
+      "n_groups_ge_min": 15,
+      "singletons": 0,
+      "silhouette": 0.461,
+      "coverage": 0.9945,
+      "weak_session_coverage": 0.952,
+      "systemic_groups": 11,
+      "purity": 0.9447,
+      "inverse_purity": 0.8025,
+      "nmi": 0.8578,
+      "ari": 0.7764,
+      "method": "kmeans k=8 + behavioural refinement"
+    },
+    "baseline": {
+      "n_groups": 55,
+      "n_groups_ge_min": 25,
+      "singletons": 15,
+      "silhouette": -0.1282,
+      "coverage": 0.196,
+      "weak_session_coverage": 0.6837,
+      "systemic_groups": 14,
+      "purity": 0.8518,
+      "inverse_purity": 0.3275,
+      "nmi": 0.6495,
+      "ari": 0.3553,
+      "method": "cipher-suite string"
+    },
+    "min_group_size": 40,
+    "n_sessions": 4000,
+    "n_weak_sessions": 2352,
+    "n_gateways": 12,
+    "has_ground_truth": true
+  },
+  "model_search": [
+    {
+      "method": "kmeans",
+      "k": 8,
+      "silhouette": 0.4768
+    },
+    {
+      "method": "agglomerative",
+      "k": 8,
+      "silhouette": 0.4736
+    }
+  ],
+  "refinement": [
+    {
+      "parent": 0,
+      "k": 4,
+      "silhouette": 0.3684
+    },
+    {
+      "parent": 2,
+      "k": 2,
+      "silhouette": 0.2803
+    },
+    {
+      "parent": 7,
+      "k": 4,
+      "silhouette": 0.3041
+    }
+  ]
+}
